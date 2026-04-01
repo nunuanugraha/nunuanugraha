@@ -33,8 +33,4 @@ Hello outlander, my name is **Nunu Ariya Nugraha**, I am a backend developer who
 ![Codeigniter](https://img.shields.io/badge/codeigniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
 
 
-### Stats ⚡
-
-![alvalen's GitHub stats](https://github-readme-stats.vercel.app/api?username=nunuanugraha&hide=issues&show_icons=true&theme=transparent) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nunuanugraha&layout=compact&theme=transparent)](https://github.com/anuraghazra/github-readme-stats)
-
 
