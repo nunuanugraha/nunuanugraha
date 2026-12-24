@@ -20,9 +20,9 @@
 
 - 😎 My name is **Nunu Ariya Nugraha** (Nunu A. Nugraha)
 - 💼 Backend Developer at **JM Digital** since January 2024, working remotely
-- 🛠️ I build and maintain around 10 websites: company profiles, e-commerce platforms, and internal business systems
+- 🛠️ With the team at JM Digital, I have helped build around 12 production websites (5 on .NET, 7 on WordPress): company profiles, e-commerce platforms, catalogues, application forms, and internal business systems. My part is the backend
 - 🔭 Core stack: **ASP.NET Core, ASP.NET MVC, C#, Microsoft SQL Server, and REST APIs**, with JavaScript, jQuery, and Bootstrap on the front end
-- 🧩 I also work with WordPress, including custom forms with email notifications to administrators and users. My earlier experience includes Laravel
+- 🧩 On .NET projects I build APIs, backend services and functions, and integrate sections and forms. On WordPress I integrate front-end sections and build custom forms with email notifications to administrators and users. My earlier experience includes Laravel
 - 🌐 Portfolio: https://nunuanugraha.netlify.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/nunuanugraha/
 - 🔗 All my projects: https://nunuanugraha-links.netlify.app/
@@ -30,7 +30,7 @@
 
 ### About Me 📄
 
-Hello, my name is **Nunu Ariya Nugraha**. I am a backend developer at **JM Digital** and a graduate of **Universitas Singaperbangsa Karawang** with a degree in **Industrial Engineering**. Since January 2024 I have been developing and maintaining web applications, including admin dashboards and REST APIs, and integrating backend services with page sections and components built by the front-end team. My Industrial Engineering background helps me understand the business process first, then build systems that are reliable, maintainable, and practical for everyday use.
+Hello, my name is **Nunu Ariya Nugraha**. I am a backend developer at **JM Digital** and a graduate of **Universitas Singaperbangsa Karawang** with a degree in **Industrial Engineering**. Since January 2024 I have been developing and maintaining web applications with the team, around 12 production websites so far (5 on .NET, 7 on WordPress). My backend work includes APIs, services and functions, admin dashboards, SQL Server databases, and integrating backend services with page sections and forms built by the front-end team. My Industrial Engineering background helps me understand the business process first, then build systems that are reliable, maintainable, and practical for everyday use.
 
 ### Tech Stack 🔥
 
